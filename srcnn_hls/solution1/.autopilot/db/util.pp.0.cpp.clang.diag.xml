@@ -1,0 +1,49 @@
+<dict>
+  <key>main-file</key>
+  <string>C:/Users/mingzhi/Desktop/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/.autopilot/db/util.pp.0.cpp</string>
+  <key>diagnostics</key>
+  <array>
+    <dict>
+      <key>level</key>
+      <string>error</string>
+      <key>filename</key>
+      <string>src/util.cpp</string>
+      <key>line</key>
+      <integer>17</integer>
+      <key>column</key>
+      <integer>9</integer>
+      <key>message</key>
+      <string>cannot use &apos;throw&apos; with exceptions disabled</string>
+      <key>ID</key>
+      <integer>2576</integer>
+    </dict>
+    <dict>
+      <key>level</key>
+      <string>error</string>
+      <key>filename</key>
+      <string>src/util.cpp</string>
+      <key>line</key>
+      <integer>37</integer>
+      <key>column</key>
+      <integer>9</integer>
+      <key>message</key>
+      <string>cannot use &apos;throw&apos; with exceptions disabled</string>
+      <key>ID</key>
+      <integer>2576</integer>
+    </dict>
+    <dict>
+      <key>level</key>
+      <string>error</string>
+      <key>filename</key>
+      <string>src/util.cpp</string>
+      <key>line</key>
+      <integer>56</integer>
+      <key>column</key>
+      <integer>9</integer>
+      <key>message</key>
+      <string>cannot use &apos;throw&apos; with exceptions disabled</string>
+      <key>ID</key>
+      <integer>2576</integer>
+    </dict>
+  </array>
+</dict>

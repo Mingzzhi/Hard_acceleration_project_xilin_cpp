@@ -1,0 +1,22 @@
+---
+MainSourceFile:  'C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/.autopilot/db/conv1.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_33_1:  '
+    FileOffset:      33
+    FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\conv1.cpp'
+    Replacements:    
+      - FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\conv1.pp.0.cpp'
+        Offset:          474455
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_33_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_35_2:  '
+    FileOffset:      35
+    FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\conv1.cpp'
+    Replacements:    
+      - FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\conv1.pp.0.cpp'
+        Offset:          474488
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_35_2: '
+...

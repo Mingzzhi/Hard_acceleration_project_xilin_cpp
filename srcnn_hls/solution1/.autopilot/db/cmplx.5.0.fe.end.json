@@ -1,0 +1,97 @@
+{
+    "1": {
+        "name": "srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2",
+        "file": "",
+        "fileloc": "0",
+        "instructions": "945",
+        "total_instructions": "945",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "64",
+            "L": "70"
+        },
+        "stores": {
+            "G": "1",
+            "L": "10"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "srcnn",
+        "file": "",
+        "fileloc": "0",
+        "instructions": "60",
+        "total_instructions": "1371",
+        "calls": "2 1 4",
+        "basicblocks": "4",
+        "loads": {
+            "L": "4"
+        },
+        "stores": {
+            "L": "6",
+            "T": "1"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "2": {
+        "name": "conv1_tiled",
+        "file": "",
+        "fileloc": "0",
+        "instructions": "150",
+        "total_instructions": "244",
+        "calls": "3",
+        "basicblocks": "4",
+        "loads": {
+            "L": "13"
+        },
+        "stores": {
+            "G": "1",
+            "L": "18"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "3": {
+        "name": "conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil",
+        "file": "",
+        "fileloc": "0",
+        "instructions": "94",
+        "total_instructions": "94",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "7"
+        },
+        "stores": {
+            "L": "8"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "4": {
+        "name": "srcnn_Pipeline_in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2",
+        "file": "",
+        "fileloc": "0",
+        "instructions": "122",
+        "total_instructions": "122",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "8"
+        },
+        "stores": {
+            "L": "12"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

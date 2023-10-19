@@ -1,0 +1,40 @@
+---
+MainSourceFile:  'C:/Users/mingzhi/Desktop/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/.autopilot/db/util.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_19_1:  '
+    FileOffset:      19
+    FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\util.cpp'
+    Replacements:    
+      - FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp'
+        Offset:          866607
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_19_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_39_1:  '
+    FileOffset:      39
+    FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\util.cpp'
+    Replacements:    
+      - FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp'
+        Offset:          867032
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_39_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_58_1:  '
+    FileOffset:      58
+    FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\util.cpp'
+    Replacements:    
+      - FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp'
+        Offset:          867416
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_58_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_73_1:  '
+    FileOffset:      73
+    FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\util.cpp'
+    Replacements:    
+      - FilePath:        'C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp'
+        Offset:          867689
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_73_1: '
+...

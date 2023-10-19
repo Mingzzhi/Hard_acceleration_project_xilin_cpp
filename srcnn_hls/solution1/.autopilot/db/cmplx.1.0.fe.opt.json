@@ -1,0 +1,80 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "5 2 1",
+    "file": "srcnn.cpp",
+    "fileloc": 3,
+    "instructions": 4,
+    "name": "srcnn",
+    "total_instructions": 542
+  },
+  "1": {
+    "basicblocks": 37,
+    "calls": "3 4 3 4",
+    "file": "conv3.cpp",
+    "fileloc": 4,
+    "instructions": 133,
+    "loads": {
+      "L": 5
+    },
+    "name": "conv3",
+    "stores": {
+      "L": 7
+    },
+    "total_instructions": 165
+  },
+  "2": {
+    "basicblocks": 40,
+    "calls": "3 4 3 4",
+    "file": "conv2.cpp",
+    "fileloc": 4,
+    "instructions": 138,
+    "loads": {
+      "L": 5
+    },
+    "name": "conv2",
+    "stores": {
+      "L": 7
+    },
+    "total_instructions": 170
+  },
+  "3": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "stl_algobase.h",
+    "fileloc": 195,
+    "instructions": 8,
+    "loads": {
+      "L": 2
+    },
+    "name": "min<int>",
+    "total_instructions": 8
+  },
+  "4": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "stl_algobase.h",
+    "fileloc": 219,
+    "instructions": 8,
+    "loads": {
+      "L": 2
+    },
+    "name": "max<int>",
+    "total_instructions": 8
+  },
+  "5": {
+    "basicblocks": 52,
+    "calls": "3 4 3 4",
+    "file": "conv1_tiled.cpp",
+    "fileloc": 4,
+    "instructions": 171,
+    "loads": {
+      "L": 5
+    },
+    "name": "conv1_tiled",
+    "stores": {
+      "L": 8
+    },
+    "total_instructions": 203
+  }
+}

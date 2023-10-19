@@ -1,0 +1,10 @@
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\conv2.pp.0.cpp:16295:6: warning: Added loop label VITIS_LOOP_31_1:   [xilinx-label-all-loops]
+     for(int ke=0;ke<1;ke++ ){
+     ^~~
+     VITIS_LOOP_31_1: 
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\conv2.pp.0.cpp:16295:6: note: FIX-IT applied suggested code changes
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\conv2.pp.0.cpp:16297:7: warning: Added loop label VITIS_LOOP_33_2:   [xilinx-label-all-loops]
+      for(int ken=0;ken<1;ken++ ){
+      ^~~
+      VITIS_LOOP_33_2: 
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\conv2.pp.0.cpp:16297:7: note: FIX-IT applied suggested code changes

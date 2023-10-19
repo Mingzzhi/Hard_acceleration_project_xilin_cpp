@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<autopilotfilemapping:AutoPilotFileMapping xmlns:autopilotfilemapping="www.autoesl.com/autopilotfilemapping">
+  <source>
+    <originFiles name="conv1.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\conv1.cpp"/>
+    <originFiles name="conv1_tiled.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\conv1_tiled.cpp"/>
+    <originFiles name="conv2.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\conv2.cpp"/>
+    <originFiles name="conv3.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\conv3.cpp"/>
+    <originFiles name="srcnn.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\srcnn.cpp"/>
+    <originFiles name="srcnn.h" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\srcnn.h"/>
+  </source>
+  <testbench>
+    <originFiles name="util.h" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\test\util.h"/>
+    <originFiles name="util.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\test\util.cpp"/>
+    <originFiles name="set5" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\test\set5"/>
+    <originFiles name="weights" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\src\weights"/>
+    <originFiles name="tb_conv1.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\test\tb_conv1.cpp"/>
+    <originFiles name="tb_srcnn.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\test\tb_srcnn.cpp"/>
+    <originFiles name="csim.cpp" path="C:\Users\mingzhi\Desktop\project_CNN\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\test\csim.cpp"/>
+  </testbench>
+</autopilotfilemapping:AutoPilotFileMapping>

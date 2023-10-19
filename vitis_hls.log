@@ -1,0 +1,245 @@
+ECHO is off.
+ECHO is off.
+NOTE: Using modified tcl85t.dll from https://gitenterprise.xilinx.com/ACT/vitis_hls_tcl
+INFO: [HLS 200-10] Running 'C:/Xilinx/Vitis_HLS/2023.1/bin/unwrapped/win64.o/vitis_hls.exe'
+INFO: [HLS 200-10] For user 'mingzhi' on host '400p1t176rg0516' (Windows NT_amd64 version 6.2) on Wed Oct 18 23:37:24 +1100 2023
+INFO: [HLS 200-10] In directory 'C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden'
+Sourcing Tcl script 'C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/csynth.tcl'
+INFO: [HLS 200-1510] Running: source C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/csynth.tcl
+INFO: [HLS 200-1510] Running: open_project srcnn_hls 
+INFO: [HLS 200-10] Opening project 'C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls'.
+INFO: [HLS 200-1510] Running: set_top srcnn 
+INFO: [HLS 200-1510] Running: add_files src/conv1.cpp 
+INFO: [HLS 200-10] Adding design file 'src/conv1.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files src/conv1_tiled.cpp 
+INFO: [HLS 200-10] Adding design file 'src/conv1_tiled.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files src/conv2.cpp 
+INFO: [HLS 200-10] Adding design file 'src/conv2.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files src/conv3.cpp 
+INFO: [HLS 200-10] Adding design file 'src/conv3.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files src/srcnn.cpp 
+INFO: [HLS 200-10] Adding design file 'src/srcnn.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files src/srcnn.h 
+INFO: [HLS 200-10] Adding design file 'src/srcnn.h' to the project
+INFO: [HLS 200-1510] Running: add_files -tb test/util.h -cflags -Isrc -Wno-unknown-pragmas 
+INFO: [HLS 200-10] Adding test bench file 'test/util.h' to the project
+INFO: [HLS 200-1510] Running: add_files -tb test/util.cpp -cflags -Isrc -Wno-unknown-pragmas 
+INFO: [HLS 200-10] Adding test bench file 'test/util.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb test/set5 -cflags -Wno-unknown-pragmas 
+INFO: [HLS 200-10] Adding test bench file 'test/set5' to the project
+INFO: [HLS 200-1510] Running: add_files -tb src/weights -cflags -Wno-unknown-pragmas 
+INFO: [HLS 200-10] Adding test bench file 'src/weights' to the project
+INFO: [HLS 200-1510] Running: add_files -tb test/tb_conv1.cpp -cflags -Isrc -Wno-unknown-pragmas 
+INFO: [HLS 200-10] Adding test bench file 'test/tb_conv1.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb test/tb_srcnn.cpp -cflags -Isrc -Wno-unknown-pragmas 
+INFO: [HLS 200-10] Adding test bench file 'test/tb_srcnn.cpp' to the project
+INFO: [HLS 200-1510] Running: add_files -tb test/csim.cpp -cflags -Isrc -Wno-unknown-pragmas 
+INFO: [HLS 200-10] Adding test bench file 'test/csim.cpp' to the project
+INFO: [HLS 200-1510] Running: open_solution solution1 -flow_target vivado 
+INFO: [HLS 200-10] Opening solution 'C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1'.
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1611] Setting target device to 'xck26-sfvc784-2LV-c'
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-1505.html
+INFO: [HLS 200-1510] Running: set_part xck26-sfvc784-2LV-c 
+INFO: [HLS 200-1510] Running: create_clock -period 10 -name default 
+INFO: [HLS 200-1510] Running: source ./srcnn_hls/solution1/directives.tcl
+INFO: [HLS 200-1510] Running: set_directive_top -name srcnn srcnn 
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.344 seconds; current allocated memory: 91.598 MB.
+INFO: [HLS 200-10] Analyzing design file 'src/conv1.cpp' ... 
+INFO: [HLS 200-10] Analyzing design file 'src/conv1_tiled.cpp' ... 
+WARNING: [HLS 207-5558] unexpected pragma parameter 'offsets' (src/conv1_tiled.cpp:11:82)
+WARNING: [HLS 207-4611] array index 9 is past the end of the array (which contains 9 elements) (src/conv1_tiled.cpp:36:4)
+INFO: [HLS 207-4110] array 'tiled_ouput' declared here (src/conv1_tiled.cpp:15:2)
+INFO: [HLS 200-10] Analyzing design file 'src/conv2.cpp' ... 
+INFO: [HLS 200-10] Analyzing design file 'src/conv3.cpp' ... 
+INFO: [HLS 200-10] Analyzing design file 'src/srcnn.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 11.14 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 214-178] Inlining function 'int const& std::min<int>(int const&, int const&)' into 'conv1_tiled(float (*) [255][255], float (*) [1][9][9], float*, float (*) [255][255])' (src/conv1_tiled.cpp:8:0)
+INFO: [HLS 214-178] Inlining function 'int const& std::max<int>(int const&, int const&)' into 'conv1_tiled(float (*) [255][255], float (*) [1][9][9], float*, float (*) [255][255])' (src/conv1_tiled.cpp:8:0)
+INFO: [HLS 214-178] Inlining function 'int const& std::min<int>(int const&, int const&)' into 'conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])' (src/conv2.cpp:8:0)
+INFO: [HLS 214-178] Inlining function 'int const& std::max<int>(int const&, int const&)' into 'conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])' (src/conv2.cpp:8:0)
+INFO: [HLS 214-178] Inlining function 'int const& std::min<int>(int const&, int const&)' into 'conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])' (src/conv3.cpp:8:0)
+INFO: [HLS 214-178] Inlining function 'int const& std::max<int>(int const&, int const&)' into 'conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])' (src/conv3.cpp:8:0)
+INFO: [HLS 214-178] Inlining function 'conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])' into 'srcnn(float (*) [255][255], float (*) [1][9][9], float*, float (*) [64][1][1], float*, float (*) [32][5][5], float*, float (*) [255][255])' (src/srcnn.cpp:11:0)
+INFO: [HLS 214-178] Inlining function 'conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])' into 'srcnn(float (*) [255][255], float (*) [1][9][9], float*, float (*) [64][1][1], float*, float (*) [32][5][5], float*, float (*) [255][255])' (src/srcnn.cpp:11:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.935 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.029 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.037 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.029 seconds; current allocated memory: 93.836 MB.
+INFO: [XFORM 203-510] Pipelining loop 'kernel_looptil' (src/conv1_tiled.cpp:55) in function 'conv1_tiled' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'out_loop2' (src/conv2.cpp:24) in function 'srcnn' automatically.
+INFO: [XFORM 203-510] Pipelining loop 'VITIS_LOOP_35_2' (src/conv3.cpp:35) in function 'srcnn' automatically.
+INFO: [XFORM 203-502] Unrolling all sub-loops inside loop 'out_loop2' (src/conv2.cpp:24) in function 'srcnn' for pipelining.
+INFO: [HLS 200-489] Unrolling loop 'in_loop2' (src/conv2.cpp:28) in function 'srcnn' completely with a factor of 64.
+INFO: [XFORM 203-11] Balancing expressions in function 'conv1_tiled' (src/conv1_tiled.cpp:15:33)...12 expression(s) balanced.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.259 seconds; current allocated memory: 93.836 MB.
+INFO: [XFORM 203-541] Flattening a loop nest 'Out_loop1' (src/conv2.cpp:21:3) in function 'srcnn'.
+INFO: [XFORM 203-541] Flattening a loop nest 'Out_lopp' (src/conv2.cpp:18:2) in function 'srcnn'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_33_1' (src/conv3.cpp:33:23) in function 'srcnn'.
+INFO: [XFORM 203-541] Flattening a loop nest 'in_loop2' (src/conv3.cpp:30:5) in function 'srcnn'.
+WARNING: [HLS 200-960] Cannot flatten loop 'out_loop2' (src/conv3.cpp:26:4) in function 'srcnn' the outer loop is not a perfect loop because there is nontrivial logic in the loop latch.
+Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-960.html
+INFO: [XFORM 203-541] Flattening a loop nest 'Out_loop1' (src/conv3.cpp:23:3) in function 'srcnn'.
+INFO: [XFORM 203-541] Flattening a loop nest 'kernel_loop_til' (src/conv1_tiled.cpp:53:29) in function 'conv1_tiled'.
+WARNING: [HLS 200-960] Cannot flatten loop 'out_looptiled_W' (src/conv1_tiled.cpp:46:21) in function 'conv1_tiled' the outer loop is not a perfect loop because there is nontrivial logic in the loop latch.
+Resolution: For help on HLS 200-960 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-960.html
+INFO: [XFORM 203-541] Flattening a loop nest 'Out_looptiled_H' (src/conv1_tiled.cpp:43:17) in function 'conv1_tiled'.
+INFO: [XFORM 203-541] Flattening a loop nest 'Out_loop_tile' (src/conv1_tiled.cpp:40:13) in function 'conv1_tiled'.
+INFO: [XFORM 203-541] Flattening a loop nest 'Out_loop1_W' (src/conv1_tiled.cpp:35:3) in function 'conv1_tiled'.
+INFO: [XFORM 203-541] Flattening a loop nest 'Out_loop_H' (src/conv1_tiled.cpp:32:2) in function 'conv1_tiled'.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.318 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'srcnn' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'kernel_loop_til_kernel_looptil'.
+WARNING: [HLS 200-880] The II Violation in module 'conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil' (loop 'kernel_loop_til_kernel_looptil'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 0) between 'store' operation ('temp_sum_2_write_ln55', src/conv1_tiled.cpp:55) of variable 'temp_sum', src/conv1_tiled.cpp:62 on local variable 'temp_sum' and 'load' operation ('temp_sum_2_load_1', src/conv1_tiled.cpp:62) on local variable 'temp_sum'.
+Resolution: For help on HLS 200-880 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil' (loop 'kernel_loop_til_kernel_looptil'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 0) between 'store' operation ('temp_sum_2_write_ln55', src/conv1_tiled.cpp:55) of variable 'temp_sum', src/conv1_tiled.cpp:62 on local variable 'temp_sum' and 'load' operation ('temp_sum_2_load_1', src/conv1_tiled.cpp:62) on local variable 'temp_sum'.
+Resolution: For help on HLS 200-880 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-880.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 3, Depth = 9, loop 'kernel_loop_til_kernel_looptil'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 2.208 seconds; current allocated memory: 93.836 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.143 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'conv1_tiled' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.952 seconds; current allocated memory: 93.836 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.188 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Out_lopp_Out_loop1_out_loop2'.
+WARNING: [HLS 200-885] The II Violation in module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' (loop 'Out_lopp_Out_loop1_out_loop2'): Unable to schedule 'load' operation ('conv2_weights_load_1', src/conv2.cpp:18->src/srcnn.cpp:18) on array 'conv2_weights' due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'conv2_weights'.
+Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' (loop 'Out_lopp_Out_loop1_out_loop2'): Unable to schedule 'load' operation ('conv2_weights_load_3', src/conv2.cpp:18->src/srcnn.cpp:18) on array 'conv2_weights' due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'conv2_weights'.
+Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' (loop 'Out_lopp_Out_loop1_out_loop2'): Unable to schedule 'load' operation ('conv2_weights_load_5', src/conv2.cpp:18->src/srcnn.cpp:18) on array 'conv2_weights' due to limited memory ports (II = 3). Please consider using a memory core with more ports or partitioning the array 'conv2_weights'.
+Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' (loop 'Out_lopp_Out_loop1_out_loop2'): Unable to schedule 'load' operation ('conv2_weights_load_7', src/conv2.cpp:18->src/srcnn.cpp:18) on array 'conv2_weights' due to limited memory ports (II = 4). Please consider using a memory core with more ports or partitioning the array 'conv2_weights'.
+Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' (loop 'Out_lopp_Out_loop1_out_loop2'): Unable to schedule 'load' operation ('conv2_weights_load_37', src/conv2.cpp:18->src/srcnn.cpp:18) on array 'conv2_weights' due to limited memory ports (II = 19). Please consider using a memory core with more ports or partitioning the array 'conv2_weights'.
+Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' (loop 'Out_lopp_Out_loop1_out_loop2'): Unable to schedule 'load' operation ('conv2_weights_load_53', src/conv2.cpp:18->src/srcnn.cpp:18) on array 'conv2_weights' due to limited memory ports (II = 27). Please consider using a memory core with more ports or partitioning the array 'conv2_weights'.
+Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' (loop 'Out_lopp_Out_loop1_out_loop2'): Unable to schedule 'load' operation ('conv2_weights_load_61', src/conv2.cpp:18->src/srcnn.cpp:18) on array 'conv2_weights' due to limited memory ports (II = 31). Please consider using a memory core with more ports or partitioning the array 'conv2_weights'.
+Resolution: For help on HLS 200-885 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-885.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 32, Depth = 270, loop 'Out_lopp_Out_loop1_out_loop2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 5 seconds. CPU system time: 0 seconds. Elapsed time: 4.918 seconds; current allocated memory: 93.836 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 3 seconds. CPU system time: 0 seconds. Elapsed time: 3.132 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'srcnn_Pipeline_in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2'.
+WARNING: [HLS 200-880] The II Violation in module 'srcnn_Pipeline_in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2' (loop 'in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 0) between 'store' operation ('temp_sum_write_ln35', src/conv3.cpp:35->src/srcnn.cpp:21) of variable 'temp_sum_1', src/conv3.cpp:40->src/srcnn.cpp:21 on local variable 'temp_sum' and 'load' operation ('temp_sum_load_1', src/conv3.cpp:40->src/srcnn.cpp:21) on local variable 'temp_sum'.
+Resolution: For help on HLS 200-880 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-880.html
+WARNING: [HLS 200-880] The II Violation in module 'srcnn_Pipeline_in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2' (loop 'in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 0) between 'store' operation ('temp_sum_write_ln35', src/conv3.cpp:35->src/srcnn.cpp:21) of variable 'temp_sum_1', src/conv3.cpp:40->src/srcnn.cpp:21 on local variable 'temp_sum' and 'load' operation ('temp_sum_load_1', src/conv3.cpp:40->src/srcnn.cpp:21) on local variable 'temp_sum'.
+Resolution: For help on HLS 200-880 see www.xilinx.com/cgi-bin/docs/rdoc?v=2023.1;t=hls+guidance;d=200-880.html
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 3, Depth = 9, loop 'in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 3 seconds. CPU system time: 0 seconds. Elapsed time: 2.909 seconds; current allocated memory: 93.836 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.173 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'srcnn' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.782 seconds; current allocated memory: 93.836 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.256 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil' pipeline 'kernel_loop_til_kernel_looptil' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_4_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_3_max_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.398 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'conv1_tiled' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_4_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fcmp_32ns_32ns_1_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_3_max_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'conv1_tiled'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.49 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2' pipeline 'Out_lopp_Out_loop1_out_loop2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_4_full_dsp_1': 3 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fcmp_32ns_32ns_1_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_3_max_dsp_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'srcnn_Pipeline_Out_lopp_Out_loop1_out_loop2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.999 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'srcnn_Pipeline_in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'srcnn_Pipeline_in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2' pipeline 'in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_4_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_3_max_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'srcnn_Pipeline_in_loop2_VITIS_LOOP_33_1_VITIS_LOOP_35_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 3 seconds. CPU system time: 3 seconds. Elapsed time: 6.301 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'srcnn' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'srcnn/input_ftmap' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'srcnn/conv1_weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'srcnn/conv1_biases' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'srcnn/conv2_weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'srcnn/conv2_biases' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'srcnn/conv3_weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'srcnn/conv3_biases' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'srcnn/output_ftmap' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'srcnn' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_4_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fcmp_32ns_32ns_1_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_3_max_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'srcnn'.
+INFO: [RTMG 210-278] Implementing memory 'srcnn_conv1_output_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'srcnn_conv2_output_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 2 seconds. CPU system time: 1 seconds. Elapsed time: 2.278 seconds; current allocated memory: 93.836 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 2.084 seconds; current allocated memory: 93.867 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.271 seconds; current allocated memory: 102.008 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for srcnn.
+INFO: [VLOG 209-307] Generating Verilog RTL for srcnn.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were NOT satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 136.41 MHz
+INFO: [HLS 200-111] Finished Command csynth_design CPU user time: 24 seconds. CPU system time: 7 seconds. Elapsed time: 45.672 seconds; current allocated memory: 10.688 MB.
+INFO: [HLS 200-112] Total CPU user time: 25 seconds. Total CPU system time: 8 seconds. Total elapsed time: 47.548 seconds; peak allocated memory: 102.375 MB.

@@ -1,0 +1,377 @@
+
+
+================================================================
+== Vitis HLS Report for 'conv1_tiled'
+================================================================
+* Date:           Wed Oct 18 23:37:45 2023
+
+* Version:        2023.1 (Build 3854077 on May  4 2023)
+* Project:        srcnn_hls
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynquplus
+* Target device:  xck26-sfvc784-2LV-c
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.016 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +------------+------------+------------+------------+------------+------------+---------+
+    |     Latency (cycles)    |    Latency (absolute)   |         Interval        | Pipeline|
+    |     min    |     max    |     min    |     max    |     min    |     max    |   Type  |
+    +------------+------------+------------+------------+------------+------------+---------+
+    |  1082016003|  1082016003|  10.820 sec|  10.820 sec|  1082016003|  1082016003|       no|
+    +------------+------------+------------+------------+------------+------------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +------------------------------------------------------------+------------+------------+----------+-----------+-----------+---------+----------+
+        |                                                            |     Latency (cycles)    | Iteration|  Initiation Interval  |   Trip  |          |
+        |                          Loop Name                         |     min    |     max    |  Latency |  achieved |   target  |  Count  | Pipelined|
+        +------------------------------------------------------------+------------+------------+----------+-----------+-----------+---------+----------+
+        |- Out_loop_H_Out_loop_tile_Out_looptiled_H_out_looptiled_W  |  1082016001|  1082016001|       260|          -|          -|  4161600|        no|
+        +------------------------------------------------------------+------------+------------+----------+-----------+-----------+---------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 12
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 3 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.23>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%ti_k = alloca i32 1"   --->   Operation 13 'alloca' 'ti_k' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%ti_j = alloca i32 1"   --->   Operation 14 'alloca' 'ti_j' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%indvar_flatten12 = alloca i32 1"   --->   Operation 15 'alloca' 'indvar_flatten12' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%ti_f = alloca i32 1"   --->   Operation 16 'alloca' 'ti_f' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%indvar_flatten43 = alloca i32 1"   --->   Operation 17 'alloca' 'indvar_flatten43' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%col = alloca i32 1"   --->   Operation 18 'alloca' 'col' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%indvar_flatten86 = alloca i32 1"   --->   Operation 19 'alloca' 'indvar_flatten86' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%row = alloca i32 1"   --->   Operation 20 'alloca' 'row' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%indvar_flatten141 = alloca i32 1"   --->   Operation 21 'alloca' 'indvar_flatten141' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%temp_sum_5_loc = alloca i64 1"   --->   Operation 22 'alloca' 'temp_sum_5_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%conv1_biases_addr = getelementptr i32 %conv1_biases, i64 0, i64 0"   --->   Operation 23 'getelementptr' 'conv1_biases_addr' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [2/2] (1.23ns)   --->   "%conv1_biases_load_1 = load i6 %conv1_biases_addr"   --->   Operation 24 'load' 'conv1_biases_load_1' <Predicate = true> <Delay = 1.23> <CoreInst = "RAM">   --->   Core 83 'RAM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 64> <RAM>
+ST_1 : Operation 25 [1/1] (0.42ns)   --->   "%store_ln32 = store i22 0, i22 %indvar_flatten141" [src/conv1_tiled.cpp:32]   --->   Operation 25 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 26 [1/1] (0.42ns)   --->   "%store_ln32 = store i8 0, i8 %row" [src/conv1_tiled.cpp:32]   --->   Operation 26 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 27 [1/1] (0.42ns)   --->   "%store_ln32 = store i19 0, i19 %indvar_flatten86" [src/conv1_tiled.cpp:32]   --->   Operation 27 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 28 [1/1] (0.42ns)   --->   "%store_ln32 = store i8 0, i8 %col" [src/conv1_tiled.cpp:32]   --->   Operation 28 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 29 [1/1] (0.42ns)   --->   "%store_ln32 = store i16 0, i16 %indvar_flatten43" [src/conv1_tiled.cpp:32]   --->   Operation 29 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 30 [1/1] (0.42ns)   --->   "%store_ln32 = store i7 0, i7 %ti_f" [src/conv1_tiled.cpp:32]   --->   Operation 30 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 31 [1/1] (0.42ns)   --->   "%store_ln32 = store i10 0, i10 %indvar_flatten12" [src/conv1_tiled.cpp:32]   --->   Operation 31 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 32 [1/1] (0.42ns)   --->   "%store_ln32 = store i5 0, i5 %ti_j" [src/conv1_tiled.cpp:32]   --->   Operation 32 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 33 [1/1] (0.42ns)   --->   "%store_ln32 = store i5 0, i5 %ti_k" [src/conv1_tiled.cpp:32]   --->   Operation 33 'store' 'store_ln32' <Predicate = true> <Delay = 0.42>
+
+State 2 <SV = 1> <Delay = 1.23>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %conv1_biases, void @empty, i32 0, i32 0, void @empty_0, i32 4294967295, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0"   --->   Operation 34 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %conv1_weights, void @empty, i32 0, i32 0, void @empty_0, i32 4294967295, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %input_ftmap, void @empty, i32 0, i32 0, void @empty_0, i32 4294967295, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 37 [1/2] (1.23ns)   --->   "%conv1_biases_load_1 = load i6 %conv1_biases_addr"   --->   Operation 37 'load' 'conv1_biases_load_1' <Predicate = true> <Delay = 1.23> <CoreInst = "RAM">   --->   Core 83 'RAM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 64> <RAM>
+ST_2 : Operation 38 [1/1] (0.00ns)   --->   "%p_mid1111 = bitcast i32 %conv1_biases_load_1"   --->   Operation 38 'bitcast' 'p_mid1111' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 39 [1/1] (0.00ns)   --->   "%br_ln32 = br void %In_loop_til" [src/conv1_tiled.cpp:32]   --->   Operation 39 'br' 'br_ln32' <Predicate = true> <Delay = 0.00>
+
+State 3 <SV = 2> <Delay = 1.23>
+ST_3 : Operation 40 [1/1] (0.00ns)   --->   "%ti_f_1 = load i7 %ti_f" [src/conv1_tiled.cpp:40]   --->   Operation 40 'load' 'ti_f_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 41 [1/1] (0.00ns)   --->   "%zext_ln40_1 = zext i7 %ti_f_1" [src/conv1_tiled.cpp:40]   --->   Operation 41 'zext' 'zext_ln40_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 42 [1/1] (0.00ns)   --->   "%conv1_biases_addr_1 = getelementptr i32 %conv1_biases, i64 0, i64 %zext_ln40_1" [src/conv1_tiled.cpp:40]   --->   Operation 42 'getelementptr' 'conv1_biases_addr_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 43 [2/2] (1.23ns)   --->   "%conv1_biases_load = load i6 %conv1_biases_addr_1" [src/conv1_tiled.cpp:40]   --->   Operation 43 'load' 'conv1_biases_load' <Predicate = true> <Delay = 1.23> <CoreInst = "RAM">   --->   Core 83 'RAM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 64> <RAM>
+
+State 4 <SV = 3> <Delay = 4.11>
+ST_4 : Operation 44 [1/1] (0.00ns)   --->   "%ti_j_1 = load i5 %ti_j" [src/conv1_tiled.cpp:40]   --->   Operation 44 'load' 'ti_j_1' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 45 [1/1] (0.00ns)   --->   "%row_1 = load i8 %row" [src/conv1_tiled.cpp:32]   --->   Operation 45 'load' 'row_1' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 46 [1/1] (0.00ns)   --->   "%indvar_flatten141_load = load i22 %indvar_flatten141" [src/conv1_tiled.cpp:32]   --->   Operation 46 'load' 'indvar_flatten141_load' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 47 [1/1] (0.00ns)   --->   "%zext_ln32 = zext i8 %row_1" [src/conv1_tiled.cpp:32]   --->   Operation 47 'zext' 'zext_ln32' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 48 [1/2] (1.23ns)   --->   "%conv1_biases_load = load i6 %conv1_biases_addr_1" [src/conv1_tiled.cpp:40]   --->   Operation 48 'load' 'conv1_biases_load' <Predicate = true> <Delay = 1.23> <CoreInst = "RAM">   --->   Core 83 'RAM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 64> <RAM>
+ST_4 : Operation 49 [1/1] (0.00ns)   --->   "%empty = bitcast i32 %conv1_biases_load" [src/conv1_tiled.cpp:40]   --->   Operation 49 'bitcast' 'empty' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 50 [1/1] (0.00ns)   --->   "%zext_ln43 = zext i5 %ti_j_1" [src/conv1_tiled.cpp:43]   --->   Operation 50 'zext' 'zext_ln43' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 51 [1/1] (0.76ns)   --->   "%empty_16 = add i9 %zext_ln43, i9 %zext_ln32" [src/conv1_tiled.cpp:43]   --->   Operation 51 'add' 'empty_16' <Predicate = true> <Delay = 0.76> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 52 [1/1] (0.91ns)   --->   "%icmp_ln32 = icmp_eq  i22 %indvar_flatten141_load, i22 4161600" [src/conv1_tiled.cpp:32]   --->   Operation 52 'icmp' 'icmp_ln32' <Predicate = true> <Delay = 0.91> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.91> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 53 [1/1] (0.91ns)   --->   "%add_ln32_1 = add i22 %indvar_flatten141_load, i22 1" [src/conv1_tiled.cpp:32]   --->   Operation 53 'add' 'add_ln32_1' <Predicate = true> <Delay = 0.91> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.91> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 54 [1/1] (0.00ns)   --->   "%br_ln32 = br i1 %icmp_ln32, void %for.inc87, void %for.end89" [src/conv1_tiled.cpp:32]   --->   Operation 54 'br' 'br_ln32' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 55 [1/1] (0.00ns)   --->   "%ti_k_load = load i5 %ti_k" [src/conv1_tiled.cpp:43]   --->   Operation 55 'load' 'ti_k_load' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 56 [1/1] (0.00ns)   --->   "%indvar_flatten12_load = load i10 %indvar_flatten12" [src/conv1_tiled.cpp:43]   --->   Operation 56 'load' 'indvar_flatten12_load' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 57 [1/1] (0.00ns)   --->   "%indvar_flatten43_load = load i16 %indvar_flatten43" [src/conv1_tiled.cpp:40]   --->   Operation 57 'load' 'indvar_flatten43_load' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 58 [1/1] (0.00ns)   --->   "%indvar_flatten86_load = load i19 %indvar_flatten86" [src/conv1_tiled.cpp:35]   --->   Operation 58 'load' 'indvar_flatten86_load' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 59 [1/1] (0.76ns)   --->   "%add_ln32 = add i8 %row_1, i8 17" [src/conv1_tiled.cpp:32]   --->   Operation 59 'add' 'add_ln32' <Predicate = (!icmp_ln32)> <Delay = 0.76> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 60 [1/1] (0.88ns)   --->   "%icmp_ln35 = icmp_eq  i19 %indvar_flatten86_load, i19 277440" [src/conv1_tiled.cpp:35]   --->   Operation 60 'icmp' 'icmp_ln35' <Predicate = (!icmp_ln32)> <Delay = 0.88> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.88> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 61 [1/1] (0.39ns)   --->   "%select_ln32_1 = select i1 %icmp_ln35, i8 %add_ln32, i8 %row_1" [src/conv1_tiled.cpp:32]   --->   Operation 61 'select' 'select_ln32_1' <Predicate = (!icmp_ln32)> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 62 [1/1] (0.00ns)   --->   "%zext_ln32_1 = zext i8 %select_ln32_1" [src/conv1_tiled.cpp:32]   --->   Operation 62 'zext' 'zext_ln32_1' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 63 [1/1] (0.00ns) (grouped into LUT with out node select_ln35_2)   --->   "%select_ln32_2 = select i1 %icmp_ln35, i32 %p_mid1111, i32 %empty" [src/conv1_tiled.cpp:32]   --->   Operation 63 'select' 'select_ln32_2' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 64 [1/1] (0.00ns) (grouped into LUT with out node select_ln35_3)   --->   "%zext_ln32_2 = zext i8 %add_ln32" [src/conv1_tiled.cpp:32]   --->   Operation 64 'zext' 'zext_ln32_2' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 65 [1/1] (0.00ns) (grouped into LUT with out node select_ln35_3)   --->   "%select_ln32_3 = select i1 %icmp_ln35, i9 %zext_ln32_2, i9 %empty_16" [src/conv1_tiled.cpp:32]   --->   Operation 65 'select' 'select_ln32_3' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 66 [1/1] (0.28ns)   --->   "%xor_ln32 = xor i1 %icmp_ln35, i1 1" [src/conv1_tiled.cpp:32]   --->   Operation 66 'xor' 'xor_ln32' <Predicate = (!icmp_ln32)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 67 [1/1] (0.78ns)   --->   "%icmp_ln46 = icmp_eq  i5 %ti_k_load, i5 17" [src/conv1_tiled.cpp:46]   --->   Operation 67 'icmp' 'icmp_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 68 [1/1] (0.00ns) (grouped into LUT with out node and_ln40)   --->   "%and_ln32 = and i1 %icmp_ln46, i1 %xor_ln32" [src/conv1_tiled.cpp:32]   --->   Operation 68 'and' 'and_ln32' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 69 [1/1] (0.78ns)   --->   "%icmp_ln43 = icmp_eq  i10 %indvar_flatten12_load, i10 289" [src/conv1_tiled.cpp:43]   --->   Operation 69 'icmp' 'icmp_ln43' <Predicate = (!icmp_ln32)> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 70 [1/1] (0.00ns) (grouped into LUT with out node and_ln35_1)   --->   "%and_ln32_1 = and i1 %icmp_ln43, i1 %xor_ln32" [src/conv1_tiled.cpp:32]   --->   Operation 70 'and' 'and_ln32_1' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 71 [1/1] (0.85ns)   --->   "%icmp_ln40 = icmp_eq  i16 %indvar_flatten43_load, i16 18496" [src/conv1_tiled.cpp:40]   --->   Operation 71 'icmp' 'icmp_ln40' <Predicate = (!icmp_ln32)> <Delay = 0.85> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.85> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 72 [1/1] (0.28ns)   --->   "%and_ln32_2 = and i1 %icmp_ln40, i1 %xor_ln32" [src/conv1_tiled.cpp:32]   --->   Operation 72 'and' 'and_ln32_2' <Predicate = (!icmp_ln32)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 73 [1/1] (0.28ns)   --->   "%or_ln35 = or i1 %and_ln32_2, i1 %icmp_ln35" [src/conv1_tiled.cpp:35]   --->   Operation 73 'or' 'or_ln35' <Predicate = (!icmp_ln32)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 74 [1/1] (0.36ns)   --->   "%select_ln35 = select i1 %or_ln35, i7 0, i7 %ti_f_1" [src/conv1_tiled.cpp:35]   --->   Operation 74 'select' 'select_ln35' <Predicate = (!icmp_ln32)> <Delay = 0.36> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.36> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 75 [1/1] (0.44ns) (out node of the LUT)   --->   "%select_ln35_2 = select i1 %and_ln32_2, i32 %p_mid1111, i32 %select_ln32_2" [src/conv1_tiled.cpp:35]   --->   Operation 75 'select' 'select_ln35_2' <Predicate = (!icmp_ln32)> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 76 [1/1] (0.39ns) (out node of the LUT)   --->   "%select_ln35_3 = select i1 %and_ln32_2, i9 %zext_ln32_1, i9 %select_ln32_3" [src/conv1_tiled.cpp:35]   --->   Operation 76 'select' 'select_ln35_3' <Predicate = (!icmp_ln32)> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 77 [1/1] (0.00ns) (grouped into LUT with out node or_ln35_1)   --->   "%xor_ln35 = xor i1 %icmp_ln40, i1 1" [src/conv1_tiled.cpp:35]   --->   Operation 77 'xor' 'xor_ln35' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 78 [1/1] (0.28ns) (out node of the LUT)   --->   "%or_ln35_1 = or i1 %icmp_ln35, i1 %xor_ln35" [src/conv1_tiled.cpp:35]   --->   Operation 78 'or' 'or_ln35_1' <Predicate = (!icmp_ln32)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 79 [1/1] (0.00ns) (grouped into LUT with out node and_ln40)   --->   "%and_ln35 = and i1 %and_ln32, i1 %or_ln35_1" [src/conv1_tiled.cpp:35]   --->   Operation 79 'and' 'and_ln35' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 80 [1/1] (0.28ns) (out node of the LUT)   --->   "%and_ln35_1 = and i1 %and_ln32_1, i1 %or_ln35_1" [src/conv1_tiled.cpp:35]   --->   Operation 80 'and' 'and_ln35_1' <Predicate = (!icmp_ln32)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 81 [1/1] (0.77ns)   --->   "%add_ln40 = add i7 %select_ln35, i7 1" [src/conv1_tiled.cpp:40]   --->   Operation 81 'add' 'add_ln40' <Predicate = (!icmp_ln32)> <Delay = 0.77> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.77> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 82 [1/1] (0.00ns) (grouped into LUT with out node or_ln40_1)   --->   "%or_ln40 = or i1 %and_ln35_1, i1 %and_ln32_2" [src/conv1_tiled.cpp:40]   --->   Operation 82 'or' 'or_ln40' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 83 [1/1] (0.28ns) (out node of the LUT)   --->   "%or_ln40_1 = or i1 %or_ln40, i1 %icmp_ln35" [src/conv1_tiled.cpp:40]   --->   Operation 83 'or' 'or_ln40_1' <Predicate = (!icmp_ln32)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 84 [1/1] (0.41ns)   --->   "%select_ln40 = select i1 %or_ln40_1, i5 0, i5 %ti_j_1" [src/conv1_tiled.cpp:40]   --->   Operation 84 'select' 'select_ln40' <Predicate = (!icmp_ln32)> <Delay = 0.41> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.41> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 85 [1/1] (0.00ns)   --->   "%zext_ln40 = zext i7 %add_ln40" [src/conv1_tiled.cpp:40]   --->   Operation 85 'zext' 'zext_ln40' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 86 [1/1] (0.36ns)   --->   "%select_ln40_1 = select i1 %and_ln35_1, i7 %add_ln40, i7 %select_ln35" [src/conv1_tiled.cpp:40]   --->   Operation 86 'select' 'select_ln40_1' <Predicate = (!icmp_ln32)> <Delay = 0.36> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.36> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 87 [1/1] (0.00ns)   --->   "%conv1_biases_addr_2 = getelementptr i32 %conv1_biases, i64 0, i64 %zext_ln40" [src/conv1_tiled.cpp:40]   --->   Operation 87 'getelementptr' 'conv1_biases_addr_2' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 88 [2/2] (1.23ns)   --->   "%conv1_biases_load_2 = load i6 %conv1_biases_addr_2" [src/conv1_tiled.cpp:40]   --->   Operation 88 'load' 'conv1_biases_load_2' <Predicate = (!icmp_ln32)> <Delay = 1.23> <CoreInst = "RAM">   --->   Core 83 'RAM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 64> <RAM>
+ST_4 : Operation 89 [1/1] (0.00ns) (grouped into LUT with out node select_ln43_1)   --->   "%select_ln40_3 = select i1 %and_ln35_1, i9 %zext_ln32_1, i9 %select_ln35_3" [src/conv1_tiled.cpp:40]   --->   Operation 89 'select' 'select_ln40_3' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 90 [1/1] (0.00ns) (grouped into LUT with out node and_ln40)   --->   "%xor_ln40 = xor i1 %and_ln35_1, i1 1" [src/conv1_tiled.cpp:40]   --->   Operation 90 'xor' 'xor_ln40' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 91 [1/1] (0.28ns) (out node of the LUT)   --->   "%and_ln40 = and i1 %and_ln35, i1 %xor_ln40" [src/conv1_tiled.cpp:40]   --->   Operation 91 'and' 'and_ln40' <Predicate = (!icmp_ln32)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 92 [1/1] (0.78ns)   --->   "%add_ln43 = add i5 %select_ln40, i5 1" [src/conv1_tiled.cpp:43]   --->   Operation 92 'add' 'add_ln43' <Predicate = (!icmp_ln32)> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 93 [1/1] (0.00ns) (grouped into LUT with out node select_ln43)   --->   "%or_ln43 = or i1 %and_ln40, i1 %and_ln35_1" [src/conv1_tiled.cpp:43]   --->   Operation 93 'or' 'or_ln43' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 94 [1/1] (0.00ns) (grouped into LUT with out node select_ln43)   --->   "%or_ln43_1 = or i1 %or_ln43, i1 %or_ln35" [src/conv1_tiled.cpp:43]   --->   Operation 94 'or' 'or_ln43_1' <Predicate = (!icmp_ln32)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 95 [1/1] (0.41ns) (out node of the LUT)   --->   "%select_ln43 = select i1 %or_ln43_1, i5 0, i5 %ti_k_load" [src/conv1_tiled.cpp:43]   --->   Operation 95 'select' 'select_ln43' <Predicate = (!icmp_ln32)> <Delay = 0.41> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.41> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 96 [1/1] (0.00ns)   --->   "%zext_ln43_1 = zext i5 %add_ln43" [src/conv1_tiled.cpp:43]   --->   Operation 96 'zext' 'zext_ln43_1' <Predicate = (!icmp_ln32)> <Delay = 0.00>
+ST_4 : Operation 97 [1/1] (0.76ns)   --->   "%p_mid110 = add i9 %zext_ln43_1, i9 %zext_ln32_1" [src/conv1_tiled.cpp:43]   --->   Operation 97 'add' 'p_mid110' <Predicate = (!icmp_ln32)> <Delay = 0.76> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 98 [1/1] (0.39ns) (out node of the LUT)   --->   "%select_ln43_1 = select i1 %and_ln40, i9 %p_mid110, i9 %select_ln40_3" [src/conv1_tiled.cpp:43]   --->   Operation 98 'select' 'select_ln43_1' <Predicate = (!icmp_ln32)> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 99 [1/1] (0.41ns)   --->   "%select_ln43_2 = select i1 %and_ln40, i5 %add_ln43, i5 %select_ln40" [src/conv1_tiled.cpp:43]   --->   Operation 99 'select' 'select_ln43_2' <Predicate = (!icmp_ln32)> <Delay = 0.41> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.41> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 100 [1/1] (0.78ns)   --->   "%add_ln46 = add i5 %select_ln43, i5 1" [src/conv1_tiled.cpp:46]   --->   Operation 100 'add' 'add_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 101 [1/1] (0.78ns)   --->   "%add_ln43_1 = add i10 %indvar_flatten12_load, i10 1" [src/conv1_tiled.cpp:43]   --->   Operation 101 'add' 'add_ln43_1' <Predicate = (!icmp_ln32)> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 102 [1/1] (0.40ns)   --->   "%select_ln43_3 = select i1 %or_ln40_1, i10 1, i10 %add_ln43_1" [src/conv1_tiled.cpp:43]   --->   Operation 102 'select' 'select_ln43_3' <Predicate = (!icmp_ln32)> <Delay = 0.40> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.40> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 103 [1/1] (0.85ns)   --->   "%add_ln40_6 = add i16 %indvar_flatten43_load, i16 1" [src/conv1_tiled.cpp:40]   --->   Operation 103 'add' 'add_ln40_6' <Predicate = (!icmp_ln32)> <Delay = 0.85> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.85> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 104 [1/1] (0.35ns)   --->   "%select_ln40_4 = select i1 %or_ln35, i16 1, i16 %add_ln40_6" [src/conv1_tiled.cpp:40]   --->   Operation 104 'select' 'select_ln40_4' <Predicate = (!icmp_ln32)> <Delay = 0.35> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.35> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 105 [1/1] (0.88ns)   --->   "%add_ln35_1 = add i19 %indvar_flatten86_load, i19 1" [src/conv1_tiled.cpp:35]   --->   Operation 105 'add' 'add_ln35_1' <Predicate = (!icmp_ln32)> <Delay = 0.88> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.88> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 106 [1/1] (0.36ns)   --->   "%select_ln35_4 = select i1 %icmp_ln35, i19 1, i19 %add_ln35_1" [src/conv1_tiled.cpp:35]   --->   Operation 106 'select' 'select_ln35_4' <Predicate = (!icmp_ln32)> <Delay = 0.36> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.36> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 107 [1/1] (0.42ns)   --->   "%store_ln46 = store i22 %add_ln32_1, i22 %indvar_flatten141" [src/conv1_tiled.cpp:46]   --->   Operation 107 'store' 'store_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.42>
+ST_4 : Operation 108 [1/1] (0.42ns)   --->   "%store_ln46 = store i8 %select_ln32_1, i8 %row" [src/conv1_tiled.cpp:46]   --->   Operation 108 'store' 'store_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.42>
+ST_4 : Operation 109 [1/1] (0.42ns)   --->   "%store_ln46 = store i19 %select_ln35_4, i19 %indvar_flatten86" [src/conv1_tiled.cpp:46]   --->   Operation 109 'store' 'store_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.42>
+ST_4 : Operation 110 [1/1] (0.42ns)   --->   "%store_ln46 = store i16 %select_ln40_4, i16 %indvar_flatten43" [src/conv1_tiled.cpp:46]   --->   Operation 110 'store' 'store_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.42>
+ST_4 : Operation 111 [1/1] (0.42ns)   --->   "%store_ln46 = store i7 %select_ln40_1, i7 %ti_f" [src/conv1_tiled.cpp:46]   --->   Operation 111 'store' 'store_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.42>
+ST_4 : Operation 112 [1/1] (0.42ns)   --->   "%store_ln46 = store i10 %select_ln43_3, i10 %indvar_flatten12" [src/conv1_tiled.cpp:46]   --->   Operation 112 'store' 'store_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.42>
+ST_4 : Operation 113 [1/1] (0.42ns)   --->   "%store_ln46 = store i5 %select_ln43_2, i5 %ti_j" [src/conv1_tiled.cpp:46]   --->   Operation 113 'store' 'store_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.42>
+ST_4 : Operation 114 [1/1] (0.42ns)   --->   "%store_ln46 = store i5 %add_ln46, i5 %ti_k" [src/conv1_tiled.cpp:46]   --->   Operation 114 'store' 'store_ln46' <Predicate = (!icmp_ln32)> <Delay = 0.42>
+ST_4 : Operation 115 [1/1] (0.00ns)   --->   "%ret_ln74 = ret" [src/conv1_tiled.cpp:74]   --->   Operation 115 'ret' 'ret_ln74' <Predicate = (icmp_ln32)> <Delay = 0.00>
+
+State 5 <SV = 4> <Delay = 6.60>
+ST_5 : Operation 116 [1/1] (0.00ns)   --->   "%col_load = load i8 %col" [src/conv1_tiled.cpp:32]   --->   Operation 116 'load' 'col_load' <Predicate = (!icmp_ln35)> <Delay = 0.00>
+ST_5 : Operation 117 [1/1] (0.39ns)   --->   "%select_ln32 = select i1 %icmp_ln35, i8 0, i8 %col_load" [src/conv1_tiled.cpp:32]   --->   Operation 117 'select' 'select_ln32' <Predicate = true> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 118 [1/1] (0.76ns)   --->   "%add_ln35 = add i8 %select_ln32, i8 17" [src/conv1_tiled.cpp:35]   --->   Operation 118 'add' 'add_ln35' <Predicate = (and_ln32_2)> <Delay = 0.76> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 119 [1/1] (0.39ns)   --->   "%select_ln35_1 = select i1 %and_ln32_2, i8 %add_ln35, i8 %select_ln32" [src/conv1_tiled.cpp:35]   --->   Operation 119 'select' 'select_ln35_1' <Predicate = true> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 120 [1/1] (0.00ns)   --->   "%zext_ln35 = zext i8 %select_ln35_1" [src/conv1_tiled.cpp:35]   --->   Operation 120 'zext' 'zext_ln35' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 121 [1/1] (0.00ns)   --->   "%zext_ln67 = zext i7 %select_ln40_1" [src/conv1_tiled.cpp:67]   --->   Operation 121 'zext' 'zext_ln67' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 122 [1/1] (0.00ns)   --->   "%zext_ln67_1 = zext i7 %select_ln40_1" [src/conv1_tiled.cpp:67]   --->   Operation 122 'zext' 'zext_ln67_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 123 [1/1] (0.00ns)   --->   "%p_shl7 = bitconcatenate i15 @_ssdm_op_BitConcatenate.i15.i7.i8, i7 %select_ln40_1, i8 0" [src/conv1_tiled.cpp:67]   --->   Operation 123 'bitconcatenate' 'p_shl7' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 124 [1/1] (0.00ns)   --->   "%zext_ln67_2 = zext i15 %p_shl7" [src/conv1_tiled.cpp:67]   --->   Operation 124 'zext' 'zext_ln67_2' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 125 [1/1] (0.84ns)   --->   "%sub_ln67 = sub i16 %zext_ln67_2, i16 %zext_ln67_1" [src/conv1_tiled.cpp:67]   --->   Operation 125 'sub' 'sub_ln67' <Predicate = true> <Delay = 0.84> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.84> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 126 [1/1] (0.00ns)   --->   "%sext_ln62 = sext i16 %sub_ln67" [src/conv1_tiled.cpp:62]   --->   Operation 126 'sext' 'sext_ln62' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 127 [1/1] (0.00ns)   --->   "%p_shl6 = bitconcatenate i10 @_ssdm_op_BitConcatenate.i10.i7.i3, i7 %select_ln40_1, i3 0" [src/conv1_tiled.cpp:62]   --->   Operation 127 'bitconcatenate' 'p_shl6' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 128 [1/1] (0.00ns)   --->   "%zext_ln62 = zext i10 %p_shl6" [src/conv1_tiled.cpp:62]   --->   Operation 128 'zext' 'zext_ln62' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 129 [1/1] (0.78ns)   --->   "%add_ln62 = add i11 %zext_ln62, i11 %zext_ln67" [src/conv1_tiled.cpp:62]   --->   Operation 129 'add' 'add_ln62' <Predicate = true> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 130 [1/2] (1.23ns)   --->   "%conv1_biases_load_2 = load i6 %conv1_biases_addr_2" [src/conv1_tiled.cpp:40]   --->   Operation 130 'load' 'conv1_biases_load_2' <Predicate = true> <Delay = 1.23> <CoreInst = "RAM">   --->   Core 83 'RAM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 64> <RAM>
+ST_5 : Operation 131 [1/1] (0.00ns) (grouped into LUT with out node select_ln40_2)   --->   "%p_mid123 = bitcast i32 %conv1_biases_load_2" [src/conv1_tiled.cpp:40]   --->   Operation 131 'bitcast' 'p_mid123' <Predicate = (and_ln35_1)> <Delay = 0.00>
+ST_5 : Operation 132 [1/1] (0.44ns) (out node of the LUT)   --->   "%select_ln40_2 = select i1 %and_ln35_1, i32 %p_mid123, i32 %select_ln35_2" [src/conv1_tiled.cpp:40]   --->   Operation 132 'select' 'select_ln40_2' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_5 : Operation 133 [1/1] (0.00ns)   --->   "%zext_ln67_3 = zext i9 %select_ln43_1" [src/conv1_tiled.cpp:67]   --->   Operation 133 'zext' 'zext_ln67_3' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 134 [1/1] (0.85ns)   --->   "%add_ln67_1 = add i17 %sext_ln62, i17 %zext_ln67_3" [src/conv1_tiled.cpp:67]   --->   Operation 134 'add' 'add_ln67_1' <Predicate = true> <Delay = 0.85> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.85> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 135 [1/1] (0.00ns)   --->   "%sext_ln67 = sext i17 %add_ln67_1" [src/conv1_tiled.cpp:67]   --->   Operation 135 'sext' 'sext_ln67' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 136 [1/1] (0.00ns)   --->   "%trunc_ln67 = trunc i17 %add_ln67_1" [src/conv1_tiled.cpp:67]   --->   Operation 136 'trunc' 'trunc_ln67' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 137 [1/1] (0.00ns)   --->   "%p_shl = bitconcatenate i22 @_ssdm_op_BitConcatenate.i22.i14.i8, i14 %trunc_ln67, i8 0" [src/conv1_tiled.cpp:67]   --->   Operation 137 'bitconcatenate' 'p_shl' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 138 [1/1] (0.00ns) (grouped into TernaryAdder)   --->   "%sub_ln67_1 = sub i22 %p_shl, i22 %sext_ln67" [src/conv1_tiled.cpp:67]   --->   Operation 138 'sub' 'sub_ln67_1' <Predicate = true> <Delay = 0.00> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 0.35> <IPBlock> <Opcode : '<invalid operator> ' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 139 [1/1] (0.00ns)   --->   "%zext_ln46 = zext i5 %select_ln43" [src/conv1_tiled.cpp:46]   --->   Operation 139 'zext' 'zext_ln46' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 140 [2/2] (5.05ns)   --->   "%call_ln43 = call void @conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil, i9 %select_ln43_1, i11 %add_ln62, i32 %conv1_weights, i8 %select_ln35_1, i5 %select_ln43, i32 %input_ftmap, i32 %temp_sum_5_loc" [src/conv1_tiled.cpp:43]   --->   Operation 140 'call' 'call_ln43' <Predicate = true> <Delay = 5.05> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_5 : Operation 141 [1/1] (0.76ns)   --->   "%add_ln67 = add i9 %zext_ln46, i9 %zext_ln35" [src/conv1_tiled.cpp:67]   --->   Operation 141 'add' 'add_ln67' <Predicate = true> <Delay = 0.76> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 142 [1/1] (0.00ns)   --->   "%zext_ln67_4 = zext i9 %add_ln67" [src/conv1_tiled.cpp:67]   --->   Operation 142 'zext' 'zext_ln67_4' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 143 [1/1] (0.70ns) (root node of TernaryAdder)   --->   "%add_ln67_2 = add i22 %sub_ln67_1, i22 %zext_ln67_4" [src/conv1_tiled.cpp:67]   --->   Operation 143 'add' 'add_ln67_2' <Predicate = true> <Delay = 0.70> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 0.35> <IPBlock> <Opcode : '<invalid operator> ' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_5 : Operation 144 [1/1] (0.42ns)   --->   "%store_ln46 = store i8 %select_ln35_1, i8 %col" [src/conv1_tiled.cpp:46]   --->   Operation 144 'store' 'store_ln46' <Predicate = true> <Delay = 0.42>
+
+State 6 <SV = 5> <Delay = 0.00>
+ST_6 : Operation 145 [1/2] (0.00ns)   --->   "%call_ln43 = call void @conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil, i9 %select_ln43_1, i11 %add_ln62, i32 %conv1_weights, i8 %select_ln35_1, i5 %select_ln43, i32 %input_ftmap, i32 %temp_sum_5_loc" [src/conv1_tiled.cpp:43]   --->   Operation 145 'call' 'call_ln43' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 7 <SV = 6> <Delay = 6.43>
+ST_7 : Operation 146 [1/1] (0.00ns)   --->   "%temp_sum_5_loc_load = load i32 %temp_sum_5_loc"   --->   Operation 146 'load' 'temp_sum_5_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : [1/1] (1.03ns)   --->   Input mux for Operation 147 '%temp_sum = fadd i32 %temp_sum_5_loc_load, i32 %select_ln40_2'
+ST_7 : Operation 147 [4/4] (5.40ns)   --->   "%temp_sum = fadd i32 %temp_sum_5_loc_load, i32 %select_ln40_2" [src/conv1_tiled.cpp:66]   --->   Operation 147 'fadd' 'temp_sum' <Predicate = true> <Delay = 5.40> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+
+State 8 <SV = 7> <Delay = 6.43>
+ST_8 : Operation 148 [3/4] (6.43ns)   --->   "%temp_sum = fadd i32 %temp_sum_5_loc_load, i32 %select_ln40_2" [src/conv1_tiled.cpp:66]   --->   Operation 148 'fadd' 'temp_sum' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+
+State 9 <SV = 8> <Delay = 6.43>
+ST_9 : Operation 149 [2/4] (6.43ns)   --->   "%temp_sum = fadd i32 %temp_sum_5_loc_load, i32 %select_ln40_2" [src/conv1_tiled.cpp:66]   --->   Operation 149 'fadd' 'temp_sum' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+
+State 10 <SV = 9> <Delay = 6.43>
+ST_10 : Operation 150 [1/4] (6.43ns)   --->   "%temp_sum = fadd i32 %temp_sum_5_loc_load, i32 %select_ln40_2" [src/conv1_tiled.cpp:66]   --->   Operation 150 'fadd' 'temp_sum' <Predicate = true> <Delay = 6.43> <CoreInst = "FAddSub_fulldsp">   --->   Core 18 'FAddSub_fulldsp' <Latency = 3> <II = 1> <Delay = 6.43> <FuncUnit> <Opcode : 'fadd' 'fsub'> <InPorts = 2> <OutPorts = 1>
+
+State 11 <SV = 10> <Delay = 2.78>
+ST_11 : [1/1] (0.42ns)   --->   Input mux for Operation 151 '%tmp_4 = fcmp_ogt  i32 %temp_sum, i32 0'
+ST_11 : Operation 151 [2/2] (2.35ns)   --->   "%tmp_4 = fcmp_ogt  i32 %temp_sum, i32 0" [src/conv1_tiled.cpp:67]   --->   Operation 151 'fcmp' 'tmp_4' <Predicate = true> <Delay = 2.35> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+
+State 12 <SV = 11> <Delay = 4.46>
+ST_12 : Operation 152 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @Out_loop_H_Out_loop_tile_Out_looptiled_H_out_looptiled_W_str"   --->   Operation 152 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 153 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 4161600, i64 4161600, i64 4161600"   --->   Operation 153 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 154 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @Out_loop1_W_Out_looptiled_H_out_looptiled_W_str"   --->   Operation 154 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 155 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @Out_loop_tile_Out_looptiled_H_out_looptiled_W_str"   --->   Operation 155 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 156 [1/1] (0.00ns)   --->   "%specloopname_ln0 = specloopname void @_ssdm_op_SpecLoopName, void @Out_looptiled_H_out_looptiled_W_str"   --->   Operation 156 'specloopname' 'specloopname_ln0' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 157 [1/1] (0.00ns)   --->   "%specloopname_ln46 = specloopname void @_ssdm_op_SpecLoopName, void @empty_6" [src/conv1_tiled.cpp:46]   --->   Operation 157 'specloopname' 'specloopname_ln46' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 158 [1/1] (0.00ns)   --->   "%bitcast_ln67 = bitcast i32 %temp_sum" [src/conv1_tiled.cpp:67]   --->   Operation 158 'bitcast' 'bitcast_ln67' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 159 [1/1] (0.00ns)   --->   "%tmp_3 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %bitcast_ln67, i32 23, i32 30" [src/conv1_tiled.cpp:67]   --->   Operation 159 'partselect' 'tmp_3' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 160 [1/1] (0.00ns)   --->   "%trunc_ln67_1 = trunc i32 %bitcast_ln67" [src/conv1_tiled.cpp:67]   --->   Operation 160 'trunc' 'trunc_ln67_1' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 161 [1/1] (0.76ns)   --->   "%icmp_ln67 = icmp_ne  i8 %tmp_3, i8 255" [src/conv1_tiled.cpp:67]   --->   Operation 161 'icmp' 'icmp_ln67' <Predicate = true> <Delay = 0.76> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.76> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_12 : Operation 162 [1/1] (0.92ns)   --->   "%icmp_ln67_1 = icmp_eq  i23 %trunc_ln67_1, i23 0" [src/conv1_tiled.cpp:67]   --->   Operation 162 'icmp' 'icmp_ln67_1' <Predicate = true> <Delay = 0.92> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.92> <FuncUnit> <Opcode : 'icmp'> <InPorts = 2> <OutPorts = 1>
+ST_12 : Operation 163 [1/1] (0.00ns) (grouped into LUT with out node select_ln67)   --->   "%or_ln67 = or i1 %icmp_ln67_1, i1 %icmp_ln67" [src/conv1_tiled.cpp:67]   --->   Operation 163 'or' 'or_ln67' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_12 : Operation 164 [1/2] (2.78ns)   --->   "%tmp_4 = fcmp_ogt  i32 %temp_sum, i32 0" [src/conv1_tiled.cpp:67]   --->   Operation 164 'fcmp' 'tmp_4' <Predicate = true> <Delay = 2.78> <CoreInst = "FCompare">   --->   Core 19 'FCompare' <Latency = 1> <II = 1> <Delay = 2.78> <FuncUnit> <Opcode : 'fcmp'> <InPorts = 2> <OutPorts = 1>
+ST_12 : Operation 165 [1/1] (0.00ns) (grouped into LUT with out node select_ln67)   --->   "%and_ln67 = and i1 %or_ln67, i1 %tmp_4" [src/conv1_tiled.cpp:67]   --->   Operation 165 'and' 'and_ln67' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_12 : Operation 166 [1/1] (0.44ns) (out node of the LUT)   --->   "%select_ln67 = select i1 %and_ln67, i32 %temp_sum, i32 0" [src/conv1_tiled.cpp:67]   --->   Operation 166 'select' 'select_ln67' <Predicate = true> <Delay = 0.44> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.44> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_12 : Operation 167 [1/1] (0.00ns)   --->   "%zext_ln67_5 = zext i22 %add_ln67_2" [src/conv1_tiled.cpp:67]   --->   Operation 167 'zext' 'zext_ln67_5' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 168 [1/1] (0.00ns)   --->   "%conv1_output_addr = getelementptr i32 %conv1_output, i64 0, i64 %zext_ln67_5" [src/conv1_tiled.cpp:67]   --->   Operation 168 'getelementptr' 'conv1_output_addr' <Predicate = true> <Delay = 0.00>
+ST_12 : Operation 169 [1/1] (1.23ns)   --->   "%store_ln67 = store i32 %select_ln67, i22 %conv1_output_addr" [src/conv1_tiled.cpp:67]   --->   Operation 169 'store' 'store_ln67' <Predicate = true> <Delay = 1.23> <CoreInst = "RAM">   --->   Core 83 'RAM' <Latency = 1> <II = 1> <Delay = 1.23> <Storage> <Opcode : 'load' 'store'> <Ports = 2> <Width = 32> <Depth = 4161600> <RAM>
+ST_12 : Operation 170 [1/1] (0.00ns)   --->   "%br_ln46 = br void %In_loop_til" [src/conv1_tiled.cpp:46]   --->   Operation 170 'br' 'br_ln46' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 1.237ns
+The critical path consists of the following:
+	'getelementptr' operation ('conv1_biases_addr') [18]  (0.000 ns)
+	'load' operation ('conv1_biases_load_1') on array 'conv1_biases' [19]  (1.237 ns)
+
+ <State 2>: 1.237ns
+The critical path consists of the following:
+	'load' operation ('conv1_biases_load_1') on array 'conv1_biases' [19]  (1.237 ns)
+
+ <State 3>: 1.237ns
+The critical path consists of the following:
+	'load' operation ('ti_f', src/conv1_tiled.cpp:40) on local variable 'ti_f' [33]  (0.000 ns)
+	'getelementptr' operation ('conv1_biases_addr_1', src/conv1_tiled.cpp:40) [38]  (0.000 ns)
+	'load' operation ('conv1_biases_load', src/conv1_tiled.cpp:40) on array 'conv1_biases' [39]  (1.237 ns)
+
+ <State 4>: 4.115ns
+The critical path consists of the following:
+	'load' operation ('indvar_flatten86_load', src/conv1_tiled.cpp:35) on local variable 'indvar_flatten86' [51]  (0.000 ns)
+	'icmp' operation ('icmp_ln35', src/conv1_tiled.cpp:35) [55]  (0.884 ns)
+	'xor' operation ('xor_ln32', src/conv1_tiled.cpp:32) [62]  (0.287 ns)
+	'and' operation ('and_ln32_2', src/conv1_tiled.cpp:32) [68]  (0.287 ns)
+	'or' operation ('or_ln35', src/conv1_tiled.cpp:35) [71]  (0.287 ns)
+	'select' operation ('select_ln35', src/conv1_tiled.cpp:35) [72]  (0.360 ns)
+	'add' operation ('add_ln40', src/conv1_tiled.cpp:40) [81]  (0.773 ns)
+	'getelementptr' operation ('conv1_biases_addr_2', src/conv1_tiled.cpp:40) [97]  (0.000 ns)
+	'load' operation ('conv1_biases_load_2', src/conv1_tiled.cpp:40) on array 'conv1_biases' [98]  (1.237 ns)
+
+ <State 5>: 6.604ns
+The critical path consists of the following:
+	'load' operation ('col_load', src/conv1_tiled.cpp:32) on local variable 'col' [50]  (0.000 ns)
+	'select' operation ('select_ln32', src/conv1_tiled.cpp:32) [56]  (0.393 ns)
+	'add' operation ('add_ln35', src/conv1_tiled.cpp:35) [69]  (0.765 ns)
+	'select' operation ('select_ln35_1', src/conv1_tiled.cpp:35) [73]  (0.393 ns)
+	'call' operation ('call_ln43', src/conv1_tiled.cpp:43) to 'conv1_tiled_Pipeline_kernel_loop_til_kernel_looptil' [121]  (5.053 ns)
+
+ <State 6>: 0.000ns
+The critical path consists of the following:
+
+ <State 7>: 6.437ns
+The critical path consists of the following:
+	'load' operation ('temp_sum_5_loc_load') on local variable 'temp_sum_5_loc' [122]  (0.000 ns)
+	multiplexor before operation 'fadd' with delay (1.035 ns)
+'fadd' operation ('temp_sum', src/conv1_tiled.cpp:66) [123]  (5.402 ns)
+
+ <State 8>: 6.437ns
+The critical path consists of the following:
+	'fadd' operation ('temp_sum', src/conv1_tiled.cpp:66) [123]  (6.437 ns)
+
+ <State 9>: 6.437ns
+The critical path consists of the following:
+	'fadd' operation ('temp_sum', src/conv1_tiled.cpp:66) [123]  (6.437 ns)
+
+ <State 10>: 6.437ns
+The critical path consists of the following:
+	'fadd' operation ('temp_sum', src/conv1_tiled.cpp:66) [123]  (6.437 ns)
+
+ <State 11>: 2.782ns
+The critical path consists of the following:
+	multiplexor before operation 'fcmp' with delay (0.427 ns)
+'fcmp' operation ('tmp_4', src/conv1_tiled.cpp:67) [130]  (2.355 ns)
+
+ <State 12>: 4.468ns
+The critical path consists of the following:
+	'fcmp' operation ('tmp_4', src/conv1_tiled.cpp:67) [130]  (2.782 ns)
+	'and' operation ('and_ln67', src/conv1_tiled.cpp:67) [131]  (0.000 ns)
+	'select' operation ('select_ln67', src/conv1_tiled.cpp:67) [132]  (0.449 ns)
+	'store' operation ('store_ln67', src/conv1_tiled.cpp:67) of variable 'select_ln67', src/conv1_tiled.cpp:67 on array 'conv1_output' [138]  (1.237 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

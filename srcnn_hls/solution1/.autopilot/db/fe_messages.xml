@@ -1,0 +1,57 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="" msg_id="207-4611" msg_severity="WARNING" msg_loc="src/conv1_tiled.cpp:36:4" msg_body="array index 9 is past the end of the array (which contains 9 elements)">
+        <args ClangWarningOption="array-bounds"/>
+    </msg>
+    <msg msg_groups="" msg_id="207-4110" msg_severity="INFO" msg_loc="src/conv1_tiled.cpp:15:2" msg_body="array 'tiled_ouput' declared here">
+        <args/>
+    </msg>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5558" msg_severity="WARNING" msg_loc="src/conv1_tiled.cpp:11:82" msg_body="unexpected pragma parameter 'offsets'">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/conv1_tiled.cpp:9:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv1_tiled" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=m_axi port=input_ftmap depth=1*255*255 bundle=input_ftmap offset=slave" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/conv1_tiled.cpp:10:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv1_tiled" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=m_axi port=conv1_weights depth=64*1*255*255 bundle=conv1_weights offset=slave" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/conv1_tiled.cpp:11:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv1_tiled" ARG_PragmaIsValid="0" ARG_PragmaOptions="mode=m_axi port=conv1_biases depth=64 bundle=conv1_weights offsets=" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/conv1_tiled.cpp:12:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv1_tiled" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=m_axi port=output_ftmap depth=64*255*255 bundle=output_ftmap offset=slave" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/conv1_tiled.cpp:13:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="conv1_tiled" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=s_axilite port=return" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/csynth.tcl:26:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="srcnn" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=srcnn" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/directives.tcl:7:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="srcnn" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=srcnn" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/conv1_tiled.cpp:8:0" msg_body="Inlining function 'int const&amp; std::min&lt;int&gt;(int const&amp;, int const&amp;)' into 'conv1_tiled(float (*) [255][255], float (*) [1][9][9], float*, float (*) [255][255])'">
+        <args Callee="int const&amp; std::min&lt;int&gt;(int const&amp;, int const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2023.1/tps/mingw/8.3.0/win64.o/nt\lib\gcc\x86_64-w64-mingw32\8.3.0\include\c++\bits/stl_algobase.h} Line 196 Column 0" Caller="conv1_tiled(float (*) [255][255], float (*) [1][9][9], float*, float (*) [255][255])" Caller-DebugLoc="File src/conv1_tiled.cpp Line 8 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/conv1_tiled.cpp:8:0" msg_body="Inlining function 'int const&amp; std::max&lt;int&gt;(int const&amp;, int const&amp;)' into 'conv1_tiled(float (*) [255][255], float (*) [1][9][9], float*, float (*) [255][255])'">
+        <args Callee="int const&amp; std::max&lt;int&gt;(int const&amp;, int const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2023.1/tps/mingw/8.3.0/win64.o/nt\lib\gcc\x86_64-w64-mingw32\8.3.0\include\c++\bits/stl_algobase.h} Line 220 Column 0" Caller="conv1_tiled(float (*) [255][255], float (*) [1][9][9], float*, float (*) [255][255])" Caller-DebugLoc="File src/conv1_tiled.cpp Line 8 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/conv2.cpp:8:0" msg_body="Inlining function 'int const&amp; std::min&lt;int&gt;(int const&amp;, int const&amp;)' into 'conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])'">
+        <args Callee="int const&amp; std::min&lt;int&gt;(int const&amp;, int const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2023.1/tps/mingw/8.3.0/win64.o/nt\lib\gcc\x86_64-w64-mingw32\8.3.0\include\c++\bits/stl_algobase.h} Line 196 Column 0" Caller="conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])" Caller-DebugLoc="File src/conv2.cpp Line 8 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/conv2.cpp:8:0" msg_body="Inlining function 'int const&amp; std::max&lt;int&gt;(int const&amp;, int const&amp;)' into 'conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])'">
+        <args Callee="int const&amp; std::max&lt;int&gt;(int const&amp;, int const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2023.1/tps/mingw/8.3.0/win64.o/nt\lib\gcc\x86_64-w64-mingw32\8.3.0\include\c++\bits/stl_algobase.h} Line 220 Column 0" Caller="conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])" Caller-DebugLoc="File src/conv2.cpp Line 8 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/conv3.cpp:8:0" msg_body="Inlining function 'int const&amp; std::min&lt;int&gt;(int const&amp;, int const&amp;)' into 'conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])'">
+        <args Callee="int const&amp; std::min&lt;int&gt;(int const&amp;, int const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2023.1/tps/mingw/8.3.0/win64.o/nt\lib\gcc\x86_64-w64-mingw32\8.3.0\include\c++\bits/stl_algobase.h} Line 196 Column 0" Caller="conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])" Caller-DebugLoc="File src/conv3.cpp Line 8 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/conv3.cpp:8:0" msg_body="Inlining function 'int const&amp; std::max&lt;int&gt;(int const&amp;, int const&amp;)' into 'conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])'">
+        <args Callee="int const&amp; std::max&lt;int&gt;(int const&amp;, int const&amp;)" Callee-DebugLoc="File {C:/Xilinx/Vitis_HLS/2023.1/tps/mingw/8.3.0/win64.o/nt\lib\gcc\x86_64-w64-mingw32\8.3.0\include\c++\bits/stl_algobase.h} Line 220 Column 0" Caller="conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])" Caller-DebugLoc="File src/conv3.cpp Line 8 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/srcnn.cpp:11:0" msg_body="Inlining function 'conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])' into 'srcnn(float (*) [255][255], float (*) [1][9][9], float*, float (*) [64][1][1], float*, float (*) [32][5][5], float*, float (*) [255][255])'">
+        <args Callee="conv2(float (*) [255][255], float (*) [64][1][1], float*, float (*) [255][255])" Callee-DebugLoc="File src/conv2.cpp Line 8 Column 0" Caller="srcnn(float (*) [255][255], float (*) [1][9][9], float*, float (*) [64][1][1], float*, float (*) [32][5][5], float*, float (*) [255][255])" Caller-DebugLoc="File src/srcnn.cpp Line 11 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="src/srcnn.cpp:11:0" msg_body="Inlining function 'conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])' into 'srcnn(float (*) [255][255], float (*) [1][9][9], float*, float (*) [64][1][1], float*, float (*) [32][5][5], float*, float (*) [255][255])'">
+        <args Callee="conv3(float (*) [255][255], float (*) [32][5][5], float*, float (*) [255][255])" Callee-DebugLoc="File src/conv3.cpp Line 8 Column 0" Caller="srcnn(float (*) [255][255], float (*) [1][9][9], float*, float (*) [64][1][1], float*, float (*) [32][5][5], float*, float (*) [255][255])" Caller-DebugLoc="File src/srcnn.cpp Line 11 Column 0"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

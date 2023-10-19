@@ -1,0 +1,20 @@
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp:30094:5: warning: Added loop label VITIS_LOOP_19_1:   [xilinx-label-all-loops]
+    for (int i = 0; i < count; i++) {
+    ^~~
+    VITIS_LOOP_19_1: 
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp:30094:5: note: FIX-IT applied suggested code changes
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp:30114:5: warning: Added loop label VITIS_LOOP_39_1:   [xilinx-label-all-loops]
+    for (int i = 0; i < count; i++) {
+    ^~~
+    VITIS_LOOP_39_1: 
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp:30114:5: note: FIX-IT applied suggested code changes
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp:30133:5: warning: Added loop label VITIS_LOOP_58_1:   [xilinx-label-all-loops]
+    for (int i = 0; i < count; i++) {
+    ^~~
+    VITIS_LOOP_58_1: 
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp:30133:5: note: FIX-IT applied suggested code changes
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp:30148:5: warning: Added loop label VITIS_LOOP_73_1:   [xilinx-label-all-loops]
+    for (int i = 0; i < count; i++) {
+    ^~~
+    VITIS_LOOP_73_1: 
+C:\Users\mingzhi\Desktop\project_CNN\project_CNN\hw-accel-23-main-project-golden\project\golden\srcnn_hls\solution1\.autopilot\db\util.pp.0.cpp:30148:5: note: FIX-IT applied suggested code changes

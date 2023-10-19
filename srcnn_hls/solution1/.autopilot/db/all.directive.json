@@ -1,0 +1,44 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "srcnn",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "srcnn"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/directives.tcl",
+    "sourceLine": 7,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "srcnn",
+    "id": 1,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "srcnn"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Users/mingzhi/Desktop/project_CNN/project_CNN/project_CNN/hw-accel-23-main-project-golden/project/golden/srcnn_hls/solution1/csynth.tcl",
+    "sourceLine": 26,
+    "success": true
+  }
+]

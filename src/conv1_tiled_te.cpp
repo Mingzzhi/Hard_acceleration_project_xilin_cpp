@@ -2,23 +2,23 @@
 #include <algorithm>
 #include <cstring>
 
-//void loading_weight1(param_t conv1_weights[N1][N0][F1][F1],param_t conv1_biases[N1],param_t localweight_conv[N1][N0][F1][F1],param_t localbiase_conv[N1])
-//{
-//	for(int fe=0;fe<N1;fe++){
-//		for(int fen=0;fen<N0;fen++){
-//
-//			for(int h=0;h<F1;h++){
-//
-//				for(int w=0;w<F1;w++){
-//					memcpy(localweight_conv,(const param_t *)&conv1_weights[fe][fen][h][w],N1*N0*F1*F1*sizeof(param_t) );
-//				}
-//
-//			}
-//		}
-//        memcpy(localbiase_conv,(const param_t *)&conv1_weights[fe],N1*sizeof(param_t) );
-//
-//	}
-//}
+void loading_weight1(param_t conv1_weights[N1][N0][F1][F1],param_t conv1_biases[N1],param_t localweight_conv[N1][N0][F1][F1],param_t localbiase_conv[N1])
+{
+	for(int fe=0;fe<N1;fe++){
+		for(int fen=0;fen<N0;fen++){
+
+			for(int h=0;h<F1;h++){
+
+				for(int w=0;w<F1;w++){
+					memcpy(localweight_conv,(const param_t *)&conv1_weights[fe][fen][h][w],N1*N0*F1*F1*sizeof(param_t) );
+				}
+
+			}
+		}
+       memcpy(localbiase_conv,(const param_t *)&conv1_weights[fe],N1*sizeof(param_t) );
+
+	}
+}
 // implements conv1 layer of SRCNN
 void conv1_tiled(ftmap_t input_ftmap[N0][H][W],
            param_t conv1_weights[N1][N0][F1][F1],
@@ -29,7 +29,7 @@ void conv1_tiled(ftmap_t input_ftmap[N0][H][W],
 #pragma HLS INTERFACE mode=m_axi port=conv1_weights depth=N1*N0*H*W bundle=conv1_weights offset=slave
 #pragma HLS INTERFACE mode=m_axi port=conv1_biases depth=N1 bundle=conv1_weights offsets=slave
 #pragma HLS INTERFACE mode=m_axi port=output_ftmap depth=N1*H*W bundle=output_ftmap offset=slave
-#pragma HLS INTERFACE mode=s_axilite port=return
+#pragma HLS INTERFACE mode=s_axilite port=return 
 
 	ftmap_t tiled_ouput[N1][F1][F1]={0};
     ftmap_t tiled_image_input[N0][F1][F1];
@@ -37,7 +37,7 @@ void conv1_tiled(ftmap_t input_ftmap[N0][H][W],
 	static param_t localweight_conv[N1][N0][F1][F1];
 	static param_t localbiase_conv[N1];
 
-	//loading_weight1(conv1_weights,conv1_biases, localweight_conv,localbiase_conv);
+	loading_weight1(conv1_weights,conv1_biases, localweight_conv,localbiase_conv);
 
 	param_t temp_sum=0;
 	const int padding=(F1/2);
@@ -86,7 +86,7 @@ void conv1_tiled(ftmap_t input_ftmap[N0][H][W],
                                 }
                             }
                         }
-                        temp_sum+conv1_biases[ti_f];
+                        temp_sum+=conv1_biases[ti_f];
                         output_ftmap[ti_f][row+ti_j][col+ti_k]=temp_sum >0 ? temp_sum :0;
                     }
                 }
